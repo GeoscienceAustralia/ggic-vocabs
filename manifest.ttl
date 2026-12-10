@@ -14,7 +14,7 @@ PREFIX schema: <https://schema.org/>
             schema:name "Catalogue Definition"
         ] ,
         [
-            dcterms:conformsTo <https://w3id.org/profile/vocpub> ;
+            dcterms:conformsTo "validator-vocpub-variant.ttl" ;
             prof:hasArtifact "vocabularies/*.ttl" ;
             prof:hasRole mrr:ResourceData ;
             schema:description "skos:ConceptsScheme objects in RDF (Turtle) files in the vocabs/ folder" ;
